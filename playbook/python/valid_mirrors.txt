@@ -1,0 +1,6 @@
+"registry-mirrors": [
+    "https://ccr.ccs.tencentyun.com",
+    "https://docker.m.daocloud.io",
+    "https://docker.imgdb.de",
+    "https://docker-0.unsee.tech"
+  ]
